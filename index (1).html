@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>[WGAR] Grand Army of the Republic</title><meta name="description" content="Official WGAR Grand Army of the Republic community site.">
+<link rel="stylesheet" href="styles.css"><style>
+/* WGAR team - self-contained styles, even if external CSS is cached */
+.wgar-team [hidden]{display:none!important}
+.wgar-team-tabs{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0 26px}
+.wgar-team-tab{appearance:none;border:1px solid #36566d;background:#0e1b2b;color:#e6f4ff;padding:12px 17px;border-radius:8px;font:700 14px/1.3 inherit;cursor:pointer;transition:.18s}
+.wgar-team-tab:hover,.wgar-team-tab:focus-visible{border-color:#64caff;background:#19344c;outline-offset:3px}
+.wgar-team-tab[aria-selected="true"]{background:#5ecaff;color:#06111c;border-color:#5ecaff;box-shadow:0 0 0 1px #5ecaff}
+.wgar-team-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px}
+.wgar-person{background:linear-gradient(145deg,#112334,#080e17);border:1px solid #2a4558;border-radius:12px;overflow:hidden;color:#edf7ff;min-width:0}
+.wgar-person[open]{border-color:#5ecaff;box-shadow:0 0 22px #1b5e8a33}
+.wgar-person-summary{display:flex;align-items:center;gap:16px;padding:18px;cursor:pointer;list-style:none;min-height:122px}
+.wgar-person-summary::-webkit-details-marker{display:none}
+.wgar-person-summary:hover{background:#ffffff08}
+.wgar-person-summary:focus-visible{outline:2px solid #5ecaff;outline-offset:-3px}
+.wgar-person-image{display:block;width:88px;height:88px;flex:none;border:1px solid #37637f;border-radius:12px;overflow:hidden;background:#192d3e}
+.wgar-person-image img{display:block;width:100%;height:100%;object-fit:cover}
+.wgar-person-heading{display:flex;flex-direction:column;gap:7px;min-width:0}
+.wgar-person-heading strong{font-size:18px;overflow-wrap:anywhere}
+.wgar-person-heading small{font-size:13px;color:#b9cbd9;line-height:1.4}
+.wgar-person-hint{font-size:12px;color:#75d1ff;font-weight:700}
+.wgar-person[open] .wgar-person-hint span{display:inline-block;transform:rotate(180deg)}
+.wgar-person-detail{display:grid;gap:12px;padding:17px 19px 20px;border-top:1px solid #2b465a;background:#091622}
+.wgar-person-label{font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:#68caff;font-weight:800}
+.wgar-person-detail p{margin:4px 0 0;color:#f1f8ff;font-size:15px}
+@media(max-width:600px){.wgar-team-tab{flex:1 1 42%;padding:11px 8px}.wgar-person-summary{padding:14px}.wgar-person-image{width:74px;height:74px}}
+</style></head><body>
+<header class="site-nav"><a class="brand" href="#home"><small>WGAR</small>Grand Army of the Republic</a>
+<button class="menu" onclick="document.querySelector('.nav-links').classList.toggle('open')">MENU</button>
+<nav class="nav-links"><a href="#about">About</a><a href="#divisions">Divisions</a><a href="#leadership">Leadership</a><a href="#staff">Our Team</a><a href="#ranks">Ranks</a><a href="laws.html">Laws</a><a href="#investment">Investment</a><a href="#applications">Applications</a><a href="#links">Links</a></nav></header>
+
+<section id="home" class="hero"><div class="hero-copy"><span class="eyebrow">Official Republic Community Hub</span>
+<h1>[WGAR]<span>Grand Army of the Republic</span></h1>
+<p>A Star Wars-inspired Roblox military community built around organized events, progression, divisions, leadership, development, and service within the Republic.</p>
+<p class="motto">Serve • Lead • Protect</p>
+<div class="actions"><a class="btn primary" href="https://www.roblox.com/groups/6678235/GAR-The-Grand-Army-of-Republic#!/about" target="_blank">Join Roblox Group</a>
+<a class="btn" href="https://www.roblox.com/games/5316345601/STAR-WARS-Coruscant" target="_blank">Deploy to Coruscant</a>
+<a class="btn" href="laws.html">WGAR Lawbook</a></div></div></section>
+
+<section id="about" class="section"><div class="section-head"><div><span class="eyebrow">The Republic</span><h2>About WGAR</h2></div>
+<p>Your central hub for WGAR divisions, leadership, ranks, laws, applications, development, community resources, and official links.</p></div>
+<div class="stats"><div class="stat"><strong>PLAY</strong><span>Coruscant & events</span></div><div class="stat"><strong>LEAD</strong><span>Officer progression</span></div>
+<div class="stat"><strong>SERVE</strong><span>Divisions & military roles</span></div><div class="stat"><strong>BUILD</strong><span>Games & systems</span></div></div></section>
+
+<section class="image-section community"><div class="image-copy"><span class="eyebrow">Play • Chat • Hang Out • Belong</span><h2>Join the Community</h2>
+<p>Take part in events, deployments, trainings, community activity, development previews, and the wider WGAR experience.</p>
+<div class="actions"><a class="btn primary" href="https://www.roblox.com/groups/6678235/GAR-The-Grand-Army-of-Republic#!/about" target="_blank">Join WGAR</a></div></div></section>
+
+<section id="divisions" class="image-section divisions-bg"><div class="image-copy"><span class="eyebrow">Choose Your Path</span><h2>Divisions</h2>
+<p>Explore WGAR divisions below. Each unit has a different role across combat, intelligence, security, command, reconnaissance, and specialist operations.</p></div></section>
+<section class="divisions-wrap"><div class="division-grid">
+  <article class="division-card"><img src="div-gar.webp" alt="Grand Army of the Republic" loading="lazy"><div class="division-overlay"><span class="tag">Main Infantry</span><h3>Grand Army of the Republic</h3><p>The backbone of WGAR. Clone troopers of the Grand Army make up the main fighting force, holding the line in battles, patrols and every major operation, and every soldier starts their path here.</p></div></article>
+  <article class="division-card"><img src="div-501st.webp" alt="501st Legion" loading="lazy"><div class="division-overlay"><span class="tag">Infantry</span><h3>501st Legion</h3><p>A front-line infantry legion specializing in direct combat, organized assaults, patrols, and major military operations. The 501st serves as a disciplined and dependable fighting force within WGAR.</p></div></article>
+  <article class="division-card"><img src="div-104th.webp" alt="104th Battalion" loading="lazy"><div class="division-overlay"><span class="tag">Combat Battalion</span><h3>104th Battalion</h3><p>Known as the Wolfpack. A close-knit combat battalion built on teamwork and loyalty, specializing in fast assaults, search-and-rescue missions and supporting other units wherever the fighting is heaviest.</p></div></article>
+  <article class="division-card"><img src="div-arc.webp" alt="Advanced Recon Commandos" loading="lazy"><div class="division-overlay"><span class="tag">Specialized Combat Division</span><h3>Advanced Recon Commandos</h3><p>WGAR's elite clone combat specialists. ARC troopers are selected for advanced skill, discipline, independence, and battlefield effectiveness, taking on high-risk missions, precision assaults, reconnaissance, and specialist operations.</p></div></article>
+  <article class="division-card"><img src="div-republic-commandos.webp" alt="Republic Commandos" loading="lazy"><div class="division-overlay"><span class="tag">Combat Division</span><h3>Republic Commandos</h3><p>A specialized combat division trained for dangerous objectives and small-team operations. Republic Commandos focus on high-risk combat, tactical missions, precision strikes, and objectives requiring advanced coordination.</p></div></article>
+  <article class="division-card"><img src="div-republic-intelligence.webp" alt="Republic Intelligence" loading="lazy"><div class="division-overlay"><span class="tag">Intelligence</span><h3>Republic Intelligence</h3><p>WGAR's intelligence division, responsible for gathering and assessing information that supports Republic operations. Its duties can include reconnaissance, investigations, intelligence support, security information, and operational awareness.</p></div></article>
+  <article class="division-card"><img src="div-coruscant-guard.webp" alt="Coruscant Guard" loading="lazy"><div class="division-overlay"><span class="tag">Law Division</span><h3>Coruscant Guard</h3><p>WGAR's law-enforcement and security division. The Coruscant Guard helps maintain order, enforce regulations, secure important areas, assist with investigations, and protect Republic personnel during official activities.</p></div></article>
+  <article class="division-card"><img src="div-red-guard.webp" alt="Red Guard" loading="lazy"><div class="division-overlay"><span class="tag">Leadership Protection</span><h3>Red Guard</h3><p>An elite guarding division assigned to protect WGAR High Command and senior leadership. Red Guards focus on close protection, secure escorts, restricted-area security, and maintaining a protective presence around leadership.</p></div></article>
+  <article class="division-card"><img src="div-republic-navy.webp" alt="Republic Navy" loading="lazy"><div class="division-overlay"><span class="tag">Naval Command</span><h3>Republic Navy</h3><p>The Republic's fleet. Naval officers command and crew the warships that carry the Grand Army into battle, handling fleet operations, navigation, bridge command and the defence of Republic space.</p></div></article>
+  <article class="division-card"><img src="div-starfighter-corps.webp" alt="Starfighter Corps" loading="lazy"><div class="division-overlay"><span class="tag">Aviation</span><h3>Starfighter Corps</h3><p>The Republic's pilots. Administered by the Navy but fighting as its own branch, the Starfighter Corps flies starfighters, bombers and gunships, winning control of the skies and giving air support and transport to the troops below.</p></div></article>
+  <article class="division-card"><img src="div-5th-fleet-security.webp" alt="5th Fleet Security" loading="lazy"><div class="division-overlay"><span class="tag">Fleet Security</span><h3>5th Fleet Security</h3><p>The security force of the Republic's warships. 5th Fleet Security troopers guard the fleet's ships from the inside, securing hangars, bridges and detention blocks and defending against boarding parties.</p></div></article>
+</div></section>
+
+<section id="leadership" class="section"><div class="section-head"><div><span class="eyebrow">Chain of Command</span><h2>WGAR Leadership</h2></div><p>The structure of WGAR leadership, command and the Officer Corps.</p></div>
+<div class="grid">
+<div class="card"><span class="tag">Group Ownership</span><h3>Group Owner</h3><p>Holds the final say over every decision in the group and sets the direction and expectations for the leadership. Only held by Witcher &amp; Vektor; there will be no third. Please don't message the Group Owners unless it is truly necessary.</p></div>
+<div class="card"><span class="tag">1st in Command</span><h3>Supreme Chancellor</h3><p>Heads the entire Leadership Team and serves as the de-facto Co-Owner of the group.</p></div>
+<div class="card"><span class="tag">2nd in Command</span><h3>Vice Chancellor</h3><p>Assists the Supreme Chancellor in running WGAR and manages the Galactic Senate.</p></div>
+<div class="card"><span class="tag">3rd in Command</span><h3>Supreme Commander</h3><p>Leads the WGAR Military Forces and all divisions. The highest-ranking uniformed member of the Grand Army.</p></div>
+<div class="card"><span class="tag">Military Forces</span><h3>Grand Marshal</h3><p>2nd in Command of their respective Military Forces, assisting the Supreme Commander in commanding the WGAR Military Forces.</p></div>
+<div class="card"><span class="tag">Office of the Chancellor</span><h3>Chief of Staff</h3><p>Also known as Chief Staff Officer. Heads the Office of the Chancellor and speaks for the Chancellor when they or the Vice Chancellor are absent.</p></div>
+<div class="card"><span class="tag">Office of the Chancellor</span><h3>Staff Officer</h3><p>Administrative and technical advisors to the Chancellor, carrying out duties delegated by leadership.</p></div>
+<div class="card"><span class="tag">Development</span><h3>Head Developer</h3><p>Oversees all development within WGAR. Developers serve under them.</p></div>
+</div></section>
+
+<section id="staff" class="section staff-section wgar-team"><div class="section-head"><div><span class="eyebrow">The people behind WGAR</span><h2>Our Team</h2></div><p>Choose a category, then select a member to view their profile.</p></div>
+<div class="wgar-team-tabs" role="tablist" aria-label="Staff categories">
+<button type="button" class="wgar-team-tab" role="tab" id="wgar-tab-0" aria-controls="wgar-panel-0" aria-selected="true" tabindex="0" data-team-tab="0">Founders &amp; Management</button>
+<button type="button" class="wgar-team-tab" role="tab" id="wgar-tab-1" aria-controls="wgar-panel-1" aria-selected="false" tabindex="-1" data-team-tab="1">Leadership</button>
+<button type="button" class="wgar-team-tab" role="tab" id="wgar-tab-2" aria-controls="wgar-panel-2" aria-selected="false" tabindex="-1" data-team-tab="2">Head Developers</button>
+<button type="button" class="wgar-team-tab" role="tab" id="wgar-tab-3" aria-controls="wgar-panel-3" aria-selected="false" tabindex="-1" data-team-tab="3">Trial Developers</button>
+</div>
+<div class="wgar-team-panel" role="tabpanel" id="wgar-panel-0" aria-labelledby="wgar-tab-0" ><div class="wgar-team-grid">
+<details class="wgar-person"><summary class="wgar-person-summary"><span class="wgar-person-image"><img class="staff-avatar" src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-E18C7388055103D7FE59C22D7D9B3BBF-Png/150/150/AvatarHeadshot/Png/noFilter" data-roblox="Witcherexostylx" data-userid="725835683" alt="Roblox avatar of Witcherexostylx" loading="lazy" referrerpolicy="no-referrer"></span><span class="wgar-person-heading"><strong>Witcherexostylx</strong><small>Founder &amp; Programmer</small><span class="wgar-person-hint">Click to view profile <span aria-hidden="true">▾</span></span></span></summary><div class="wgar-person-detail"><div><span class="wgar-person-label">Position</span><p>Founder &amp; Programmer</p></div><div><span class="wgar-person-label">Experience</span><p>49.3M+ Visits</p></div></div></details>
+<details class="wgar-person"><summary class="wgar-person-summary"><span class="wgar-person-image"><img class="staff-avatar" data-roblox="Vektor" alt="Roblox avatar of Vektor" loading="lazy" referrerpolicy="no-referrer"></span><span class="wgar-person-heading"><strong>Vektor</strong><small>Co-Owner</small><span class="wgar-person-hint">Click to view profile <span aria-hidden="true">▾</span></span></span></summary><div class="wgar-person-detail"><div><span class="wgar-person-label">Position</span><p>Co-Owner</p></div><div><span class="wgar-person-label">Experience</span><p>23M+ Visits</p></div></div></details>
+</div></div>
+<div class="wgar-team-panel" role="tabpanel" id="wgar-panel-1" aria-labelledby="wgar-tab-1" hidden><div class="wgar-team-grid">
+<details class="wgar-person"><summary class="wgar-person-summary"><span class="wgar-person-image"><img class="staff-avatar" data-roblox="YeIIowFragment" alt="Roblox avatar of YeIIowFragment" loading="lazy" referrerpolicy="no-referrer"></span><span class="wgar-person-heading"><strong>YeIIowFragment</strong><small>Programmer &amp; Supreme Chancellor</small><span class="wgar-person-hint">Click to view profile <span aria-hidden="true">▾</span></span></span></summary><div class="wgar-person-detail"><div><span class="wgar-person-label">Position</span><p>Programmer &amp; Supreme Chancellor</p></div><div><span class="wgar-person-label">Experience</span><p>700K+ Visits</p></div></div></details>
+<details class="wgar-person"><summary class="wgar-person-summary"><span class="wgar-person-image"><img class="staff-avatar" src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-98A3434CE2D7D71C55BDE3ADC54A04DA-Png/150/150/AvatarHeadshot/Png/noFilter" data-roblox="Slaimperator" data-userid="987348982" alt="Roblox avatar of Slaimperator" loading="lazy" referrerpolicy="no-referrer"></span><span class="wgar-person-heading"><strong>Slaimperator</strong><small>Builder &amp; Vice Chancellor</small><span class="wgar-person-hint">Click to view profile <span aria-hidden="true">▾</span></span></span></summary><div class="wgar-person-detail"><div><span class="wgar-person-label">Position</span><p>Builder &amp; Vice Chancellor</p></div><div><span class="wgar-person-label">Experience</span><p>200K+ Visits</p></div></div></details>
+<details class="wgar-person"><summary class="wgar-person-summary"><span class="wgar-person-image"><img class="staff-avatar" data-roblox="Paocomglutem" alt="Roblox avatar of Paocomglutem" loading="lazy" referrerpolicy="no-referrer"></span><span class="wgar-person-heading"><strong>Paocomglutem</strong><small>Supreme Commander</small><span class="wgar-person-hint">Click to view profile <span aria-hidden="true">▾</span></span></span></summary><div class="wgar-person-detail"><div><span class="wgar-person-label">Position</span><p>Supreme Commander</p></div><div><span class="wgar-person-label">Experience</span><p>10K+ Visits</p></div></div></details>
+</div></div>
+<div class="wgar-team-panel" role="tabpanel" id="wgar-panel-2" aria-labelledby="wgar-tab-2" hidden><div class="wgar-team-grid">
+<details class="wgar-person"><summary class="wgar-person-summary"><span class="wgar-person-image"><img class="staff-avatar" src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-7838F4D4C84AF7E17446502415521A60-Png/150/150/AvatarHeadshot/Png/noFilter" data-roblox="JCS98765" data-userid="1352450725" alt="Roblox avatar of JCS98765" loading="lazy" referrerpolicy="no-referrer"></span><span class="wgar-person-heading"><strong>JCS98765</strong><small>Head Developer</small><span class="wgar-person-hint">Click to view profile <span aria-hidden="true">▾</span></span></span></summary><div class="wgar-person-detail"><div><span class="wgar-person-label">Position</span><p>Head Developer</p></div></div></details>
+</div></div>
+<div class="wgar-team-panel" role="tabpanel" id="wgar-panel-3" aria-labelledby="wgar-tab-3" hidden><div class="wgar-team-grid">
+<details class="wgar-person"><summary class="wgar-person-summary"><span class="wgar-person-image"><img class="staff-avatar" src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-5EC0290D566C00DDD677A3C82BFB7FEF-Png/150/150/AvatarHeadshot/Png/noFilter" data-roblox="H1Astro123" data-userid="2519870343" alt="Roblox avatar of H1Astro123" loading="lazy" referrerpolicy="no-referrer"></span><span class="wgar-person-heading"><strong>H1Astro123</strong><small>UI/GFX Artist &amp; Modeler</small><span class="wgar-person-hint">Click to view profile <span aria-hidden="true">▾</span></span></span></summary><div class="wgar-person-detail"><div><span class="wgar-person-label">Position</span><p>UI/GFX Artist &amp; Modeler</p></div><div><span class="wgar-person-label">Experience</span><p>2K+ Visits</p></div></div></details>
+<details class="wgar-person"><summary class="wgar-person-summary"><span class="wgar-person-image"><img class="staff-avatar" src="https://tr.rbxcdn.com/30DAY-AvatarHeadshot-43293D7E3EABCBB6FB29BDD3AA2C55D6-Png/150/150/AvatarHeadshot/Png/noFilter" data-roblox="Zyfrox21" data-userid="4286297954" alt="Roblox avatar of Zyfrox21" loading="lazy" referrerpolicy="no-referrer"></span><span class="wgar-person-heading"><strong>Zyfrox21</strong><small>Programmer &amp; Modeler</small><span class="wgar-person-hint">Click to view profile <span aria-hidden="true">▾</span></span></span></summary><div class="wgar-person-detail"><div><span class="wgar-person-label">Position</span><p>Programmer &amp; Modeler</p></div><div><span class="wgar-person-label">Experience</span><p>800+ Visits</p></div></div></details>
+<details class="wgar-person"><summary class="wgar-person-summary"><span class="wgar-person-image"><img class="staff-avatar" data-roblox="Paocomglutem" alt="Roblox avatar of Paocomglutem" loading="lazy" referrerpolicy="no-referrer"></span><span class="wgar-person-heading"><strong>Paocomglutem</strong><small>Trial Terrain Developer</small><span class="wgar-person-hint">Click to view profile <span aria-hidden="true">▾</span></span></span></summary><div class="wgar-person-detail"><div><span class="wgar-person-label">Position</span><p>Trial Terrain Developer</p></div><div><span class="wgar-person-label">Experience</span><p>10K+ Visits</p></div></div></details>
+</div></div>
+</section>
+<section id="ranks" class="section"><div class="section-head"><div><span class="eyebrow">Military Structure</span><h2>High Command &amp; Officers</h2></div></div>
+<h3 class="rank-group-title">Military High Command</h3>
+<div class="grid">
+<div class="card"><span class="tag">C-4</span><h3>Officer Corps Director</h3><p>Marshal Commanders serve as Officer Corps Director, heading the Officer Corps and overseeing all officers, their training and their conduct.</p></div>
+<div class="card"><span class="tag">C-3</span><h3>Sector Marshals &amp; Deputy Officer Corps Director</h3><p>Senior Clone Commanders serve as Sector Marshal of the sector they are assigned to, such as the Republic Security Forces, or as Deputy Officer Corps Director.</p></div>
+<div class="card"><span class="tag">C-2</span><h3>Deputy Sector Marshals</h3><p>Regimental Commanders assist the Sector Marshals in running their sector and take over when the Sector Marshal is unavailable.</p></div>
+<div class="card"><span class="tag">C-1</span><h3>Divisional Commanding Officers</h3><p>Battalion Commanders command their assigned divisions and are the first step into High Command.</p></div>
+</div>
+<h3 class="rank-group-title">Republic Officer Corps</h3>
+<div class="grid">
+<div class="card"><span class="tag">General Grade</span><h3>General Grade Republic Officer</h3><p>The highest rank within the Officer Corps, with a path up to Military High Command.</p></div>
+<div class="card"><span class="tag">Field Grade</span><h3>Field Grade Republic Officer</h3><p>Senior to the lower officers, with more experience than the average officer.</p></div>
+<div class="card"><span class="tag">Company Grade</span><h3>Company Grade Republic Officer</h3><p>Regular officers of the Officer Corps, responsible for hosting events and enforcing discipline on regular soldiers in-game.</p></div>
+<div class="card"><span class="tag">Officer on Trial</span><h3>Officer on Trial</h3><p>Newly appointed officers completing their final assignment from the Officer Academy. Once finished, they are promoted to Second Lieutenant.</p></div>
+</div></section>
+
+<section class="section"><div class="section-head"><div><span class="eyebrow">Republic Legal Code</span><h2>WGAR Laws</h2></div>
+<p>The WGAR Lawbook covers community conduct, military discipline, in-game law, investigations, punishments, appeals, command responsibilities, and development rules.</p></div>
+<div class="card"><h3>WGAR Code of Military & Community Law</h3><p>Read the complete internal lawbook and regulations.</p><div class="actions"><a class="btn primary" href="laws.html">Open Lawbook</a></div></div></section>
+
+<section class="section"><div class="section-head"><div><span class="eyebrow">Honors of the Republic</span><h2>Medals & Honors</h2></div></div>
+<div class="grid"><div class="card"><h3>Retired Officer / High Command</h3><p>For personnel who honorably served for one month or longer within the Officer Corps or High Command.</p></div>
+<div class="card"><h3>Medal of Honor</h3><p>Recognizes exceptional service, sacrifice, and contributions to WGAR.</p></div>
+<div class="card"><h3>Medal of Valor</h3><p>Recognizes exceptional courage, dedication, and valor while serving the Republic.</p></div>
+<div class="card"><h3>Medal of the Worthy</h3><p>Reserved for extraordinary trust, loyalty, dedication, and service to WGAR.</p></div></div>
+<div class="notice">Medals are manually assigned. Do not request honors you have not officially earned; staff may verify eligibility.</div></section>
+
+<section id="investment" class="section"><div class="section-head"><div><span class="eyebrow">Support Development</span><h2>GAR Investment Program</h2></div>
+<p>Community support funds game development, assets, systems, advertisements, and the continued growth of WGAR.</p></div>
+<div class="grid two"><div class="card"><h3>Accepted Methods</h3><p>Robux • PayPal • Gift Cards</p><p><strong>Minimum: 1,000 R$ or $10 USD.</strong></p>
+<p>This is recurring monthly community support in exchange for listed community and in-game benefits. It does not provide profit, equity, ownership, or financial returns.</p></div>
+<div class="card"><h3>Supporter Perks</h3><p>Custom morph • Custom lightsaber • Custom minigun • Custom in-game team • Investor role/channels • Early sneak peeks • 1 rank-up • Priority support • 1 free AOS ticket for 2 days • Additional benefits by agreement.</p><p>Interested? DM <strong>W1tcherexostylx</strong>.</p></div></div></section>
+
+<section id="applications" class="section"><div class="section-head"><div><span class="eyebrow">Join the Team</span><h2>Applications</h2></div></div>
+<div class="grid two"><div class="card"><span class="tag">Coming Soon</span><h3>Officer Applications</h3><p>Apply to enter the Republic Officer Corps and take responsibility for events, discipline, military leadership, and community operations.</p></div>
+<div class="card"><span class="tag">Coming Soon</span><h3>Developer Applications</h3><p>Apply to work on maps, games, systems, bots, UI, assets, optimization, and technical resources.</p></div></div></section>
+
+<section class="section"><div class="section-head"><div><span class="eyebrow">Technical Command</span><h2>Development</h2></div></div>
+<div class="grid"><div class="card"><h3>Maps & Environments</h3><p>Coruscant areas, military interiors, event locations, lighting, props, buildings, and explorable environments.</p></div>
+<div class="card"><h3>NPC & Gameplay Systems</h3><p>Pathfinding, patrols, obstacle avoidance, player-aware dialogue, idle animations, blaster reactions, combat, fleeing, death, and NPC alerts.</p></div>
+<div class="card"><h3>Technical Systems</h3><p>Weapons, UI, administration systems, bots, optimization, custom assets, and future gameplay systems.</p></div></div></section>
+
+<section id="links" class="section"><div class="section-head"><div><span class="eyebrow">Official Access</span><h2>Important Links</h2></div></div>
+<div class="links"><a class="link-card" target="_blank" href="https://www.roblox.com/groups/6678235/GAR-The-Grand-Army-of-Republic#!/about"><span>Roblox</span><strong>WGAR Group</strong></a>
+<a class="link-card" target="_blank" href="https://www.roblox.com/games/5316345601/STAR-WARS-Coruscant"><span>Roblox Game</span><strong>Coruscant</strong></a>
+<a class="link-card" target="_blank" href="https://en.help.roblox.com/hc/en-us/articles/203313410-Roblox-Community-Rules"><span>Platform Rules</span><strong>Roblox Standards</strong></a>
+<a class="link-card" target="_blank" href="https://discord.com/guidelines"><span>Platform Rules</span><strong>Discord Guidelines</strong></a></div></section>
+<footer><div><strong>[WGAR] Grand Army of the Republic</strong><br>Serve • Lead • Protect</div><div>For the Republic.</div></footer>
+<script src="script.js"></script><script>
+// Standalone category switching: works even if script.js is cached or missing.
+(()=>{const root=document.querySelector('.wgar-team');if(!root)return;const tabs=[...root.querySelectorAll('[data-team-tab]')];const panels=[...root.querySelectorAll('.wgar-team-panel')];function activate(n){tabs.forEach((t,i)=>{const selected=i===n;t.setAttribute('aria-selected',String(selected));t.tabIndex=selected?0:-1;panels[i].hidden=!selected;});}tabs.forEach((t,i)=>{t.addEventListener('click',()=>activate(i));t.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;e.preventDefault();let n=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+(e.key==='ArrowRight'?1:-1)+tabs.length)%tabs.length;activate(n);tabs[n].focus();});});root.querySelectorAll('details.wgar-person').forEach(d=>d.addEventListener('toggle',()=>{if(!d.open)return;root.querySelectorAll('details.wgar-person').forEach(other=>{if(other!==d)other.open=false;});}));activate(0);})();
+</script></body></html>
